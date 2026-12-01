@@ -32,6 +32,7 @@ Below are current and prior students, postdocs, and visiting scientists associat
 * [Nathalie Chavarria](https://www.researchgate.net/profile/Nathalie-Chavarria) (in PhD Program 2023 -)
 * (If interested, please reach out)
 ### Undergrads
+* [Sandra Hernandez](https://www.linkedin.com/in/sandra-hernandez-21b72429b/) (research beginning 2026)
 * (If interested, please reach out)
 
 ## Past
