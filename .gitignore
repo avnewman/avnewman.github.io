@@ -5,3 +5,8 @@ _site
 vendor
 .DS_Store
 *~
+old/
+_sass/old
+_layouts/old
+_includes/old
+assets/old
