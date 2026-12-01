@@ -211,6 +211,7 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - html  # my old html files
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
   - /old # old files
