@@ -11,6 +11,11 @@ Below is a running list of [peer-reviewed](#peer-reviewed), and [other](#other) 
 
 ## Peer-reviewed:
 
+1. Kalugana, C., C. J. Ebinger, A. Kyambikwa, T. Niyitegeka, M. Musila, E. Knight, A. Uwasempabuka, D. Murekezi, A. V. Newman (2026).
+	Activation of Rift Fault Arrays After Dike Intrusion: Kivu Rift, Africa,
+	<i>Geochemistry, Geophysics, Geosystems</i>, 27 (12), e2026GC012929.
+	<a  href="https://doi.org/10.1029/2026GC012929">https://doi.org/10.1029/2026GC012929</a>
+
 1. Murekezi, D., A. Newman,  C. Wauthier,  C. J. Ebinger,  P. Lundgren,  J. Gonzalez Santana,  T. Niyitegeka,  G. Nyandwi, 
     T. Habiyakare,  J. Uwiduhaye (2026), 
     Characterization of Crustal Deformation During the May 2021 Nyiragongo Eruption Using InSAR and GNSS Data,
