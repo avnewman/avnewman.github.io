@@ -24,7 +24,7 @@ excerpt: "identify, quantify, understand, mitigate"
 
 **Spring 2027**
 
-Most course material will be made available through the [Course Canvas Page](https://gatech.instructure.com/courses/520256)
+Most course material will be made available through the [Course Canvas Page](https://gatech.instructure.com/courses/585320)
 
 ## Instructor:
 * [Andrew Newman](/about)
